@@ -1,0 +1,57 @@
+/*
+CSS Selector = hva skal vi endre? header
+CSS Decleration = blokken hvor koden finned {}
+CSS Rule = hva og hvordan skal ting endred property:value; display:flex; */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  gap: 16px;
+  list-style-type: none;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.aboutText, .aboutImg {
+  width: 50%;
+}
+
+.projects {
+  height: 80vh;
+  display: flex; 
+  flex-direction: column;
+}
+
+.projectImg {
+  width: 240px;
+}
+.contact {
+  height: 10vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.credits {
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+}
